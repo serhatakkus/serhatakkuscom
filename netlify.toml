@@ -12,6 +12,13 @@
     X-Frame-Options = "DENY"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
+# Kill switch for the old Gatsby service worker (see public/sw.js): never cache
+# it, so returning visitors' browsers always fetch the current version.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
 [[headers]]
   for = "/fonts/*"
   [headers.values]
