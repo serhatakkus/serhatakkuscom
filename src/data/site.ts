@@ -90,6 +90,19 @@ export const pillars = [
 
 export const projects = [
   {
+    name: "Reversi",
+    href: "https://reversi.serhatakkus.com",
+    year: "2026",
+    role: "Designer & developer",
+    status: "Live",
+    featured: true,
+    summary:
+      "Reversi (Othello) with six computer levels. The engine is a plain Java library, and the same code runs on the JVM and — compiled to WebAssembly — in the browser.",
+    detail:
+      "The computer thinks on the player's own device, in Web Workers so the page never freezes, which makes the game a static site that costs nothing to host however many people play. Human or computer on either side, undo, move scores and a board editor; the whole engine is about 90 KB of WebAssembly.",
+    stack: ["Java", "WebAssembly (TeaVM)", "TypeScript", "Vite"],
+  },
+  {
     name: "Çanakkale Tenis Platformu",
     href: "https://tenisplatformu.org",
     year: "2025 — now",
@@ -108,7 +121,7 @@ export const projects = [
     year: "2019 — now",
     role: "Founder",
     status: "Active",
-    featured: true,
+    featured: false,
     summary:
       "My software brand. ParionTech is where I take on product work, consulting and the ideas I want to build properly rather than quickly.",
     detail:
